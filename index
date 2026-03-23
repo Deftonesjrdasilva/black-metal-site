@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Black Metal Text</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Courier New", monospace;
+      background: black;
+      color: #e6e6e6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-image: radial-gradient(circle at center, #111 0%, #000 80%);
+    }
+
+    .container {
+      max-width: 800px;
+      padding: 40px;
+      border: 1px solid #444;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+      background: rgba(0,0,0,0.85);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #fff;
+      text-shadow: 0 0 10px #aaa, 0 0 20px #666;
+    }
+
+    p {
+      line-height: 1.8;
+      font-size: 1.1rem;
+      margin-top: 20px;
+    }
+
+    .symbol {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #888;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #555;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="symbol">☩ ☽ ☠ ☾ ☩</div>
+    <h1>Seu Título Aqui</h1>
+    <p>
+Serei bem sincero, Gaby. Eu tive que alterar o texto que estava aqui, pois fiquei profundamente triste com você hoje. Sempre te dei prioridade, sempre estive aqui por você e nunca joguei meus medos e inseguranças para você. Sempre falei o que você precisava fazer para me ter, te mostrei o caminho até mim, e ver você ignorando isso é muito triste para mim.
+</p>
+
+<p>
+Eu gostei muito do nosso momento juntos. Gostei muito de ter jogado Minecraft com você e queria poder continuar, mas eu de verdade estou muito dolorido. Eu tinha coisas dentro de mim que não me perdoo, como eu te disse, e você está apenas acrescentando dor em mim.
+</p>
+
+<p>
+Não adianta nada você me pedir desculpas se no dia seguinte vai fazer a mesma coisa. Sempre olhei para você com amor e atenção, sempre quis te mostrar o quanto você era importante para mim. Eu te valorizei, mas não dá para mim.
+</p>
+
+<p>
+Serei bem sincero: você quebrou minha confiança várias vezes e eu tentei seguir em frente com você, mas não serei esse monstro que você demonstrou para mim. Não serei esse tipo de pessoa que você pensa.
+</p>
+
+<p>
+Eu fiz tudo que eu podia fazer. Eu fiz tudo mesmo com as minhas dores. Eu não joguei nada em você, pois nossos traumas não justificam quem somos. Você sabe o quanto minha vida é uma merda e sabe o quanto eu preciso de amor e atenção, e você não fez questão.
+</p>
+
+<p>
+Por isso eu não irei insistir. Mas eu ainda desejo o seu bem e espero que você ache o que procura. Seja feliz com quem quiser, conquiste suas coisas.
+</p>
+
+    <footer>
+      © 2026 — Black Metal Aesthetic
+    </footer>
+  </div>
+
+</body>
+</html>
